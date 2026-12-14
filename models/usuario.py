@@ -1,5 +1,5 @@
 class Usuario:
-    #Construtor da classe Local
+
     def __init__(self, username, senha_user, email_user, id_usuario=None):
         self._id_usuario = id_usuario
         self._username = username
