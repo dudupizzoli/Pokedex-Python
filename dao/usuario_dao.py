@@ -161,7 +161,7 @@ class UsuarioDAO:
         
         cursor = conn.cursor()
         sql = """
-            select id_usuario, username, senha, email from usuarios_minicity
+            select id_usuario, username, senha, email from usuarios_pokedex
             where email = :email and senha = :senha
             """
 
