@@ -10,10 +10,10 @@ class Pokemon:
         self._peso = peso                        
         self._stats = stats if stats is not None else {}
 
-def __str__(self):
+    def __str__(self):
         stats = "\n".join(f"  {nome}: {valor}" for nome, valor in self._stats.items())
         return (
-            f"\n#{self._id_pokemon} {self._nome.capitalize()}"
+            f"\n#{self._id_pokemon} - {self._nome.capitalize()}"
             f"\nTipos: {', '.join(self._tipos)}"
             f"\nAltura: {self._altura} m | Peso: {self._peso} kg"
             f"\nStats:\n{stats}"

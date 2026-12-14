@@ -17,7 +17,7 @@ class PokemonAPI:
         try:
             resposta = requests.get(f"{PokemonAPI.url_base}/{consulta}", timeout=10)
 
-            if resposta.status_code == 404:                                           # bug 3
+            if resposta.status_code == 404:                                          
                 print(f"\nPokémon '{pokemon}' não encontrado.")
                 return None
 
